@@ -65,7 +65,7 @@ Both static and **interactive visualizations (Plotly)** were used for better int
 * Visualized trading volume patterns to detect **high-activity days**.
 * Significant spikes often aligned with **dividend announcements or stock splits**.
 
-### 🔹 4. Dividends & Stock Splits Timeline
+### 4. Dividends & Stock Splits Timeline
 
 * Mapped **corporate actions (dividends/splits)** against the closing price timeline.
 * Helped understand how such events influenced market sentiment and stock value.
